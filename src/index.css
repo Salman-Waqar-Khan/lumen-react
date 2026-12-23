@@ -281,7 +281,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 /* Leaves room for the sticky header when jumping to a section */
 [id^='cat-'], [id^='at-'] { scroll-margin-top: 90px; }
-main { min-height: 70vh; }
+/* clip, not hidden, so the angled hero background cannot widen the page on phones */
+main { min-height: 70vh; overflow-x: clip; }
 
 /* ============ REVEAL ============ */
 .reveal { opacity: 0; transform: translateY(34px); transition: opacity 0.9s var(--ease-out-expo), transform 0.9s var(--ease-out-expo); }
