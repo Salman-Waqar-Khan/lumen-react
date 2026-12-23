@@ -1,0 +1,145 @@
+export const featuredProducts = [
+  {
+    name: 'Fjord Chair',
+    detail: 'Minimalist Lounge',
+    price: '€2,450',
+    image: '/images/lumen-p1.jpg',
+    alt: 'Fjord lounge chair in pale ash and undyed wool',
+    to: '/catalogue#cat-lounge',
+  },
+  {
+    name: 'Basalt Table',
+    detail: 'Monolith Tables',
+    price: '€6,900',
+    image: '/images/lumen-p2.jpg',
+    alt: 'Basalt monolith dining table with a single stone base',
+    to: '/catalogue#cat-tables',
+  },
+  {
+    name: 'Meridian Lamp',
+    detail: 'Architectural Lighting',
+    price: '€1,780',
+    image: '/images/lumen-p3.jpg',
+    alt: 'Meridian floor lamp casting a soft vertical light',
+    to: '/catalogue#cat-lighting',
+  },
+]
+
+export const collections = [
+  {
+    id: 'cat-lounge',
+    title: 'Minimalist Lounge',
+    count: '09 pieces',
+    className: 'catalogue-section',
+    products: [
+      {
+        name: 'Fjord Chair',
+        detail: 'Ash / Wool',
+        price: '€2,450',
+        image: '/images/lumen-l1.jpg',
+        alt: 'Fjord lounge chair',
+      },
+      {
+        name: 'Skagen Sofa',
+        detail: 'Oak / Bouclé',
+        price: '€5,200',
+        image: '/images/lumen-l2.jpg',
+        alt: 'Skagen low sofa',
+      },
+      {
+        name: 'Vidde Daybed',
+        detail: 'Oak / Linen',
+        price: '€3,850',
+        image: '/images/lumen-l3.jpg',
+        alt: 'Vidde daybed',
+      },
+    ],
+  },
+  {
+    id: 'cat-tables',
+    title: 'Monolith Tables',
+    count: '07 pieces',
+    className: 'band band-slice',
+    products: [
+      {
+        name: 'Basalt Table',
+        detail: 'Honed Stone',
+        price: '€6,900',
+        image: '/images/lumen-t1.jpg',
+        alt: 'Basalt dining table',
+      },
+      {
+        name: 'Plinth Side',
+        detail: 'Travertine',
+        price: '€1,650',
+        image: '/images/lumen-t2.jpg',
+        alt: 'Plinth side table',
+      },
+      {
+        name: 'Strata Console',
+        detail: 'Oak / Stone',
+        price: '€4,300',
+        image: '/images/lumen-t3.jpg',
+        alt: 'Strata console table',
+      },
+    ],
+  },
+  {
+    id: 'cat-lighting',
+    title: 'Architectural Lighting',
+    count: '12 pieces',
+    className: 'catalogue-section',
+    products: [
+      {
+        name: 'Meridian Lamp',
+        detail: 'Brass / Opal Glass',
+        price: '€1,780',
+        image: '/images/lumen-g1.jpg',
+        alt: 'Meridian floor lamp',
+      },
+      {
+        name: 'Halo Pendant',
+        detail: 'Patinated Brass',
+        price: '€980',
+        image: '/images/lumen-g2.jpg',
+        alt: 'Halo pendant light',
+      },
+      {
+        name: 'Skygge Sconce',
+        detail: 'Oak / Linen Shade',
+        price: '€640',
+        image: '/images/lumen-g3.jpg',
+        alt: 'Skygge wall sconce',
+      },
+    ],
+  },
+  {
+    id: 'cat-textiles',
+    title: 'Bespoke Textiles',
+    count: 'Made to order',
+    className: 'band band-slice band-crimson',
+    products: [
+      {
+        name: 'Gotland Throw',
+        detail: 'Undyed Wool',
+        price: '€420',
+        image: '/images/lumen-x1.jpg',
+        alt: 'Gotland woven throw',
+      },
+      {
+        name: 'Dune Rug',
+        detail: 'Wool / Flax',
+        price: 'from €2,100',
+        image: '/images/lumen-x2.jpg',
+        alt: 'Dune flatweave rug',
+      },
+      {
+        name: 'Tidal Panels',
+        detail: 'Washed Linen',
+        price: 'from €760',
+        image: '/images/lumen-x3.jpg',
+        alt: 'Tidal linen curtain panels',
+      },
+    ],
+  },
+]
